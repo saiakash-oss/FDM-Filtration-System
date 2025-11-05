@@ -1,5 +1,5 @@
-# FDM-Filtration-System
+# Solar-Vehicle-Championship
 
-Designed and prototyped a modular filtration unit validated to capture over 95% of target VOCs and ultrafine particles during FDM printing.
+Led a 5-member team in the design of a lightweight chassis and suspension, contributing to a 20% weight reduction from the previous year's model, resulting in the Best Design Award.
 
-Tools: SolidWorks, FDM Printing, Laser Cutting, Prototyping.
+Tools: SolidWorks, Materials Analysis, FEA (Basics), Chassis Design.
